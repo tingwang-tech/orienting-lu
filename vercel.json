@@ -3,6 +3,18 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "orienting\\.lu" }],
+      "destination": "https://tzuting.com/",
+      "statusCode": 307
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www\\.orienting\\.lu" }],
+      "destination": "https://tzuting.com/",
+      "statusCode": 307
+    },
+    {
       "source": "/",
       "has": [
         { "type": "host", "value": "newsletter.orienting.lu" }
